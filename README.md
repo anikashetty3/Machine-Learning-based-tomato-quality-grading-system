@@ -18,7 +18,7 @@ ML system for automated tomato quality classification with 95% accuracy.
 - Model: 2.6M parameters
 
 ## Team
-Nishigandha Choudhury, Anika Ramya Shetty, Vaishnavi K V, Ashwini  
+Anika Ramya Shetty, Nishigandha Choudhury, Vaishnavi K V, Ashwini  
 Mentor: Dr. Gokul Rajan V  
 Alliance University, Bengaluru
 
