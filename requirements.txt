@@ -1,0 +1,6 @@
+tensorflow
+gradio
+pillow
+numpy
+h5py
+opencv-python-headless
